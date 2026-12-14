@@ -1,5 +1,4 @@
 package day07;
-import java.util.*;
 public class Stringcountcharacternospace {
     public static void main(String[] args) {
         //program to count the no of characters in a string dont cound spaces

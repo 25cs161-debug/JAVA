@@ -1,5 +1,4 @@
 package day07;
-import java.util.*;
 public class Stringreverse {
     public static void main(String[] args) {
         //method 1 using charAt function

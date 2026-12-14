@@ -1,0 +1,18 @@
+package day03;
+
+import java.util.Scanner;
+public class Multitable {
+    public static void main(String[] args) {
+        Scanner in = new Scanner(System.in);
+        int a = in.nextInt();
+        int b = in.nextInt();
+        for(int i=1;i<=a;i++){
+            for(int j=1;j<=b;j++){
+                System.out.print(i*j+"\t");
+            }
+            System.out.println();
+        }
+        in.close();
+    }
+    
+}

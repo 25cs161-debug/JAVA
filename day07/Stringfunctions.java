@@ -5,13 +5,10 @@ public class Stringfunctions {
         String name = "Tamil";
         name.concat(" Nadu"); //not possible (cant mutable the same object)
         System.out.println(name);
-
        name = name.concat(" Nadu"); //possible(name is here different object so mutable possible)
        System.out.println(name);
-
        name= name.toUpperCase();
        System.out.println(name);
-
        name = name.toLowerCase();
        System.out.println(name); 
        //string also consider space as a character
@@ -51,11 +48,5 @@ public class Stringfunctions {
        String abc = "siddharth,2025,drngpit";
        String[] newabc = abc.split(","); //it splits the string upto the given character and store in it array
        System.out.println(Arrays.toString(newabc));
-       
-
-
-
-
     }
-    
 }

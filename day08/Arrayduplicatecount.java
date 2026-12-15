@@ -2,7 +2,6 @@ package day08;
 public class Arrayduplicatecount {
     public static void main(String[] args) {
         int[] arr = {1,2,3,1,2,5};
-        int[] b = new int[arr.length];
         //to find duplicate element
        for(int i=0;i<arr.length;i++){
         int count = 0;

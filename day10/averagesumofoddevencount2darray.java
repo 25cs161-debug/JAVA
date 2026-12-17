@@ -1,44 +1,42 @@
 package day10;
-
 public class averagesumofoddevencount2darray {
+    // Online Java Compiler (Editor)
+// Write and run Java online using this editor.
+
+
     public static void main(String[] args) {
-         int[][] arr = {{1,2,3},
-                        {4,5,6},
-                        {7,8,9}} ;     
-        int count=0;
-        int sum=0;
+        int [][] a= {{4,2,3},
+                    {4,5,65},
+                    {7,1,9}};
+        int count =0;
+        int i,j;
+        int sum =0;
+        int evensum =0;
         int oddsum=0;
-        int evensum=0;
-        int count2=0;
-        for(int i=0;i<arr.length;i++){
-            for(int j=0;j<arr[i].length;j++){
-                sum=sum+arr[i][j];
+        int d=a.length;
+        for (i=0;i<d;i++){
+            for (j=0;j<d;j++){
+                if (a[i][j]>=50){
+                    System.out.print(a[i][j]);
+                    System.out.println();
+                }
+                if (a[i][j]%5==0){
+                    System.out.print(a[i][j]+" ");
+                }if (a[i][j]%2==0){
+                    evensum+=a[i][j];
+                }else 
+                    oddsum+=a[i][j];
+                sum= sum+a[i][j];
                 count++;
             }
         }
-        System.out.println("The sum of elements are "+sum);
-        System.out.println("The total number of elements is "+count);
-        System.out.println("The average of matrix elements is "+(sum/count));
-         for(int i=0;i<arr.length;i++){
-            
-            for(int j=0;j<arr[i].length;j++){
-                if(arr[i][j]%2==0){
-                    evensum+=arr[i][j];
-                }
-                else{
-                    oddsum+=arr[i][j];
-                }
-            }
-        }
-        System.out.println("The sum of add elements "+oddsum);
-        System.out.println("The sum of even elements "+evensum);
-        for(int i=0;i<arr.length;i++){
-            for(int j=0;j<arr[i].length;j++){
-                if(arr[i][j]>50){
-                    count2++;
-                }
-            }
-        }
-        System.out.print("The number of elements greater than 50 "+count2);
+        System.out.println();
+        System.out.println(count);
+        System.out.println(sum);
+        System.out.println((double)(sum/count));
+        System.out.println(evensum);
+        System.out.println(oddsum);
     }
 }
+       
+    

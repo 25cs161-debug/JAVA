@@ -2,7 +2,7 @@ package day09;
 
 public class Frequencyofcharacter {
     public static void main(String[] args) {
-        String str = "This is java programming";
+         String str = "This is java programming";
 
         String sh = "";
         for(int i=0;i<str.length();i++){
@@ -33,7 +33,7 @@ public class Frequencyofcharacter {
             }
             System.out.println(a[i]+" "+count);
             i=j;
-        }
+        } 
 
         //another method
         String newstring = "This is a java program";

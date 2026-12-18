@@ -29,7 +29,8 @@ public class Functionspractice {
         multiplication(a);
         even(1,50);
         System.out.println();
-        square(1,10);      
+        square(1,10);    
+        in.close();  
     }
     
 }

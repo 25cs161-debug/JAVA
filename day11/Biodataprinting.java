@@ -26,6 +26,7 @@ public class Biodataprinting {
         System.out.print("Enter your age: ");
         int age = in.nextInt();
         biodata(name, degree, college, city, hobbies, age);
+        in.close();
 
     }
     
